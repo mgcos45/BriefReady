@@ -1,4 +1,18 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# BriefReady — Zero-Hallucination Project Brief Review
+
+BriefReady helps teams turn rough project requests into clear, actionable briefs. The analysis endpoint is a placeholder; structured Gemini extraction and exact-substring verification are planned for Phase 4.
+
+## Privacy
+BriefReady is stateless. Client messages are not permanently stored by default. `.env.local` is ignored by Git.
+
+## Local setup
+1. Install Node.js 20.9+.
+2. Run `npm install`.
+3. Set `GEMINI_API_KEY` in `.env.local` (placeholder is provided for local startup).
+4. Run `npm run dev`.
+
+## Tech stack
+Next.js App Router, React, TypeScript, Tailwind CSS, Google Gemini Node.js SDK (`@google/genai`), and ESLint. No database, ORM, or auth library.
 
 ## Getting Started
 
