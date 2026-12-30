@@ -1,40 +1,50 @@
-# BriefReady Phase 1
+# BriefReady — Zero-Hallucination Project Brief Review
 
-A responsive, interactive project-request workspace. The browser reviews pasted text locally, displays exact source evidence, and lets the user edit and copy the brief, checklist and client questions.
+BriefReady helps teams turn rough project requests into clear, actionable briefs. The analysis endpoint is a placeholder; structured Gemini extraction and exact-substring verification are planned for Phase 4.
 
-## Run
+## Privacy
+BriefReady is stateless. Client messages are not permanently stored by default. `.env.local` is ignored by Git.
 
-Use Node.js 22.18 or newer.
+## Local setup
+1. Install Node.js 20.9+.
+2. Run `npm install`.
+3. Set `GEMINI_API_KEY` in `.env.local` (placeholder is provided for local startup).
+4. Run `npm run dev`.
 
-```sh
-npm install
+## Tech stack
+Next.js App Router, React, TypeScript, Tailwind CSS, Google Gemini Node.js SDK (`@google/genai`), and ESLint. No database, ORM, or auth library.
+
+## Getting Started
+
+First, run the development server:
+
+```bash
 npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
 ```
 
-Open http://localhost:3000. The fictional Freelance DM is loaded initially. Select Short request and press Load Sample Request to try the minimal example. Paste your own text and select Analyze Request to review it.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-```sh
-npm run typecheck
-npm test
-npm run build
-```
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-## Files
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-- `components/BriefReadyWorkspace.tsx` contains the interactive workspace.
-- `lib/analyze.ts` contains the deterministic extraction and question rules.
-- `app/globals.css` contains the full responsive styling and Tailwind theme.
-- `DESIGN-TOKENS.css` is the reusable theme snippet.
-- `DESIGN-FLOW.md` contains the Mermaid flow and state specification.
-- `AI-TOOL-DISCLOSURE.md` records the tools and assistance used.
-- `tests/analyze.test.mjs` checks evidence integrity and common uncertainty cases.
+## Learn More
 
-## Scope and limitations
+To learn more about Next.js, take a look at the following resources:
 
-The analyzer is an offline, rule-based prototype. It recognizes common English project phrases and can miss unusual wording or misinterpret context. A source quote proves that text occurs in the request; it does not prove the interpretation. The user must review findings and confirm decisions with the client. No LLM, external integration, account, database, browser storage or analytics is used by the application. Reloading the page clears edits. Clipboard actions intentionally copy text to the operating system clipboard.
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-Commercial fonts are resolved locally if installed and fall back to system fonts. No font files are included.
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Event use
+## Deploy on Vercel
 
-The problem statement requires meaningful development during the official build window. Use this draft only in accordance with the event rules and disclose the AI assistance and dependencies. Do not represent unperformed team contributions or pre-window work as work completed during the event.
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
