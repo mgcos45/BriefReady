@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Cooper BT";
+  src: local("Cooper BT"), local("Cooper Black"), local("CooperBlack");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Avant Garde";
+  src: local("Avant Garde"), local("ITC Avant Garde Gothic"), local("Century Gothic");
+  font-display: swap;
+}
+@theme static {
+  --color-brief-pink: #FFB5D8;
+  --color-brief-lime: #C6FF4D;
+  --color-brief-gray: #D9D9D9;
+  --color-brief-ink: #20211d;
+  --font-display: "Cooper BT", "Cooper Black", Georgia, "Times New Roman", serif;
+  --font-label: "Avant Garde", "Century Gothic", "Trebuchet MS", sans-serif;
+}
