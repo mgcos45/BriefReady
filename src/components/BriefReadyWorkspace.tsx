@@ -2,7 +2,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import { analyze, clientQuestions, SAMPLES, type Analysis, type Finding, type Kind, type State } from "../lib/analyze";
+import { analyze, clientQuestions, SAMPLES, type Analysis, type Finding, type Kind, type State } from "../../lib/analyze";
 
 type IconName = "logo" | "shield" | "spark" | "arrow" | "copy" | "edit" | "check" | "quote" | "alert" | "help" | "file" | "list" | "message" | "refresh" | "external" | "chevron";
 const paths: Record<IconName, React.ReactNode> = {
